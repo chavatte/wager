@@ -32,7 +32,8 @@ _____________|','   ///_/-------------/   |                 \_/_________________
 
 > *"Faust did not sell his soul for gold. He sold it for a moment that would never end. Two hundred years later, we sign the exact same contract every single day—only now it comes with an 'Accept' button, an infinite feed, and 12 interest-free installments."*
 
-[![Version](https://img.shields.io/badge/version-1.0.0-0f172a.svg)](https://github.com/chavatte/wager/releases)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25054709.svg)](https://doi.org/10.5281/zenodo.25054709)
+[![Version](https://img.shields.io/badge/version-1.0.1-0f172a.svg)](https://github.com/chavatte/wager/releases)
 [![License](https://img.shields.io/badge/license-MIT-22c55e.svg)](./LICENSE)
 
 **Live:** [wager.chavatte.dpdns.org](https://wager.chavatte.dpdns.org/)
