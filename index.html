@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#050807" />
+  <meta name="author" content="VELOCÍFERO · João Carlos Chavatte" />
+  <meta name="description"
+    content="VELOCÍFERO: the pact that never stopped — an essay on Goethe, Faust, and the modern world: infinite feeds, novelty economy, instant credit, anxiety, and Hartmut Rosa's resonance as a way out." />
+  <meta name="keywords"
+    content="VELOCÍFERO, Goethe, Faust, Wilhelm Meister, Hartmut Rosa, social acceleration, resonance, essay, technology, attention economy" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:site_name" content="VELOCÍFERO" />
+  <meta property="og:title" content="VELOCÍFERO: the pact that never stopped" />
+  <meta property="og:description"
+    content="Faust did not sell his soul for gold. He sold it for a moment that would never end. An essay on Goethe, modern acceleration, and Hartmut Rosa's resonance." />
+  <meta property="og:image" content="./src/assets/capa.webp" />
+  <meta property="og:url" content="https://home.chavatte.dpdns.org/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VELOCÍFERO: the pact that never stopped" />
+  <meta name="twitter:description"
+    content="An essay on Goethe, Faust, and the modern world: infinite feeds, novelty economy, instant credit, anxiety, and resonance." />
+  <meta name="twitter:image" content="./src/assets/capa.webp" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050807'/%3E%3Crect x='4' y='4' width='56' height='56' rx='9' fill='none' stroke='%232bff88' stroke-width='2' stroke-opacity='0.65'/%3E%3Cpath d='M16 18 L32 48 L48 18' fill='none' stroke='%232bff88' stroke-width='5' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Ccircle cx='32' cy='15' r='3' fill='%232bff88'/%3E%3C/svg%3E" />
+  <title>VELOCÍFERO: the pact that never stopped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,800;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="container hero__layout">
+      <div>
+        <p class="hero__tag">SYS.ESSAY // VELOCÍFERO</p>
+        <h1 class="hero__title">
+          VELOCÍFERO
+          <span class="hero__subtitle" id="hero-subtitle"></span>
+        </h1>
+        <p class="hero__lede" id="hero-lede"></p>
+        <dl class="hero__meta" id="hero-meta"></dl>
+        <div class="hero__actions" id="hero-actions"></div>
+      </div>
+      <figure class="hero-cover">
+        <img class="hero-cover__image" id="cover-image" src="./src/assets/capa.webp" alt="" width="1280"
+          height="1920" />
+        <figcaption class="hero-cover__caption" id="cover-caption"></figcaption>
+      </figure>
+    </div>
+  </header>
+  <nav class="toc" id="toc-nav" aria-label="Table of contents">
+    <div class="container toc__bar">
+      <div class="toc__list" id="toc-list"></div>
+      <div class="lang-switch" role="group" aria-label="Language selector / Seletor de idioma">
+        <button type="button" class="lang-switch__btn is-active" data-set-lang="en" aria-pressed="true">
+          EN
+        </button>
+        <button type="button" class="lang-switch__btn" data-set-lang="pt" aria-pressed="false">
+          PT
+        </button>
+      </div>
+    </div>
+  </nav>
+  <main class="container container--reading">
+    <article class="essay" id="essay">
+      <div id="essay-intro"></div>
+      <div id="essay-sections"></div>
+      <h4 class="essay__endmark" id="essay-endmark"></h4>
+      <div class="colophon" id="essay-colophon"></div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container container--reading">
+      <div class="site-footer__refs" id="footer-refs"></div>
+      <div class="colophon site-footer__colophon">
+        <span>© VELOCÍFERO · JOÃO CARLOS CHAVATTE</span>
+        <span>
+          <a class="site-footer__link" href="https://home.chavatte.dpdns.org/" target="_blank"
+            rel="noopener">home.chavatte.dpdns.org</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="./src/script.js"></script>
+</body>
+</html>

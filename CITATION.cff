@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "VELOCÍFERO: the pact that never stopped"
+version: 1.0.0
+date-released: 2026-12-09
+authors:
+  - family-names: Chavatte
+    given-names: João Carlos
+    orcid: https://orcid.org/0009-0001-8432-4349
+    affiliation: "Chavatte Security"
+abstract: "Bilingual web edition of the essay VELOCÍFERO: the pact that never stopped — Goethe, Faust, and modern acceleration: infinite feeds, novelty economy, instant credit, anxiety, and Hartmut Rosa's resonance."
+license: MIT
+repository-code: https://github.com/chavatte/wager
+url: https://wager.chavatte.dpdns.org/
+keywords:
+  - goethe
+  - faust
+  - hartmut-rosa
+  - social-acceleration
+  - resonance
+  - attention-economy
+  - essay
